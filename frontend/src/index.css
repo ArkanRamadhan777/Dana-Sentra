@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@400..700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  
+  --color-brand-navy: #0F172A;
+  --color-brand-mint: #34D399;
+  --color-brand-yellow: #FACC15;
+}
+
+/* Custom Memphis Design styling rules */
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #F8FAFC;
+  color: #0F172A;
+  overflow-x: hidden;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+* {
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.no-visible-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-visible-scrollbar::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+}
+
+/* Memphis Cards */
+.memphis-card {
+  border: 3px solid #0F172A;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  box-shadow: 5px 5px 0px 0px #0F172A;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.memphis-card-interactive:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0px 0px #0F172A;
+}
+
+/* Memphis Buttons */
+.memphis-btn-yellow {
+  border: 3px solid #0F172A;
+  background-color: #FACC15;
+  color: #0F172A;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0px 0px #0F172A;
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+}
+
+.memphis-btn-yellow:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px 0px #0F172A;
+}
+
+.memphis-btn-yellow:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px 0px #0F172A;
+}
+
+.memphis-btn-yellow:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.memphis-btn-mint {
+  border: 3px solid #0F172A;
+  background-color: #34D399;
+  color: #0F172A;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0px 0px #0F172A;
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+}
+
+.memphis-btn-mint:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px 0px #0F172A;
+}
+
+.memphis-btn-mint:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px 0px #0F172A;
+}
+
+.memphis-btn-mint:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.memphis-btn-navy {
+  border: 3px solid #0F172A;
+  background-color: #0F172A;
+  color: #FFFFFF;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0px 0px #34D399;
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+}
+
+.memphis-btn-navy:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px 0px #34D399;
+}
+
+.memphis-btn-navy:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px 0px #34D399;
+}
+
+.memphis-btn-navy:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.memphis-btn-white {
+  border: 3px solid #0F172A;
+  background-color: #FFFFFF;
+  color: #0F172A;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0px 0px #0F172A;
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+}
+
+.memphis-btn-white:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px 0px #0F172A;
+}
+
+.memphis-btn-white:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px 0px #0F172A;
+}
+
+.memphis-btn-white:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Memphis Input fields */
+.memphis-input {
+  border: 3px solid #0F172A;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background-color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.15s ease;
+}
+
+.memphis-input:focus {
+  outline: none;
+  border-color: #34D399;
+  box-shadow: 3px 3px 0px 0px #0F172A;
+}
+
+.memphis-input:disabled {
+  background-color: #F1F5F9;
+  cursor: not-allowed;
+}
+
+/* Accent Badge decoration */
+.memphis-badge {
+  border: 2px solid #0F172A;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Stark grid lines (Memphis art accent) */
+.memphis-grid-bg {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(15, 23, 42, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+}
+
+.memphis-dots-bg {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.1) 1.5px, transparent 1.5px);
+  background-size: 15px 15px;
+}
